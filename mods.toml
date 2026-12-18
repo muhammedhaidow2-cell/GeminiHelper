@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="geminihelper"
+version="0.1.0"
+displayName="Gemini Helper"
+description="Forge 1.20.1 Türkçe yapay zeka asistan modu"
+
+[[dependencies.geminihelper]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.geminihelper]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+    
